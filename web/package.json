@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "hls.js": "1.6.16"
+  },
+  "name": "nexo-play-web",
+  "type": "module",
+  "version": "1.2.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev.mjs",
+    "start": "node dev.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
