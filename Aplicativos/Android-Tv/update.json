@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 80,
-  "versionName": "1.6.5",
-  "latestVersionCode": 80,
-  "latestVersionInfo": "Versão 1.6.5",
+  "versionCode": 81,
+  "versionName": "1.6.6",
+  "latestVersionCode": 81,
+  "latestVersionInfo": "Versão 1.6.6",
   "codeDownloader": "",
   "releaseNotes": [
-    "Ajusta a navegação do Top 10 e a faixa de serviços conforme o tema.",
-    "Exibe as posições ao lado dos cartazes, incluindo o número 10.",
-    "Permite procurar o conteúdo em outros servidores disponíveis."
+    "Ajusta a faixa dos streamings, a rolagem e o tamanho dos cards do Top 10.",
+    "Reposiciona os números atrás das capas e preserva a largura do número 10.",
+    "Acelera a busca no catálogo e melhora a descoberta dos outros servidores do código."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.5.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.5.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.6.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.6.apk",
   "mandatory": false,
-  "sha256": "963161362D1FBC5B7C66273E0C9D955372D7F7C3FACAEB3838AE8D70BE2A3AB0"
+  "sha256": "CDBDD053FFDC8E2DFA0714FFE73F2997941894BAE6929284A3E01A37F364EDBE"
 }
