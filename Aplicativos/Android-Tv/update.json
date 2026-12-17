@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 87,
-  "versionName": "1.7.2",
-  "latestVersionCode": 87,
-  "latestVersionInfo": "Versão 1.7.2",
+  "versionCode": 88,
+  "versionName": "1.7.3",
+  "latestVersionCode": 88,
+  "latestVersionInfo": "Versão 1.7.3",
   "codeDownloader": "",
   "releaseNotes": [
-    "Aumenta os números do Top 10 e ajusta o espaçamento.",
-    "Ajusta o desenho da aba de streaming selecionada."
+    "Retoma o contorno da aba dos streamings dentro da faixa.",
+    "Ajusta os números do Top 10 sobre as capas e amplia o número 10."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.2.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.2.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.3.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.3.apk",
   "mandatory": false,
-  "sha256": "151683B91F5A356C4BE5D10A57E9ECF397E2D4B72C82437E03B4BB7405F0BC52"
+  "sha256": "6A10B797873B88D7D9A89528E718EA8714EECD01AD32E78C2AD95731DBBBE1CB"
 }
