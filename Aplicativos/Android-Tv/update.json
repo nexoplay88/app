@@ -1,17 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 82,
-  "versionName": "1.6.7",
-  "latestVersionCode": 82,
-  "latestVersionInfo": "Versão 1.6.7",
+  "versionCode": 83,
+  "versionName": "1.6.8",
+  "latestVersionCode": 83,
+  "latestVersionInfo": "Versão 1.6.8",
   "codeDownloader": "",
   "releaseNotes": [
-    "Ajusta o espaçamento dos cards e a posição dos números no Top 10.",
-    "Corrige a navegação entre as fileiras de séries e filmes.",
-    "Mostra o nome de cada servidor durante a busca de conteúdo."
+    "Reposiciona o Continue assistindo abaixo da data.",
+    "Mantém a faixa Em Alta visível durante a navegação pelo Top 10."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.7.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.7.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.8.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.8.apk",
   "mandatory": false,
-  "sha256": "EB1CC3F3F1762B4CAC25E7BCCD8E0CF0F8042833BD66904503757E07A61BD687"
+  "sha256": "D45C27E08839E4DC72F467CB585FFE470345AC4E1341BE9A14AC285DDCA8618E"
 }
