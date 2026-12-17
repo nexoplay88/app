@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 83,
-  "versionName": "1.6.8",
-  "latestVersionCode": 83,
-  "latestVersionInfo": "Versão 1.6.8",
+  "versionCode": 84,
+  "versionName": "1.6.9",
+  "latestVersionCode": 84,
+  "latestVersionInfo": "Versão 1.6.9",
   "codeDownloader": "",
   "releaseNotes": [
-    "Reposiciona o Continue assistindo abaixo da data.",
-    "Mantém a faixa Em Alta visível durante a navegação pelo Top 10."
+    "Mantém a faixa Em Alta parada durante a navegação no Top 10.",
+    "Amplia o fundo da faixa e suaviza o movimento das listas."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.8.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.8.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.9.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.9.apk",
   "mandatory": false,
-  "sha256": "D45C27E08839E4DC72F467CB585FFE470345AC4E1341BE9A14AC285DDCA8618E"
+  "sha256": "10C7B986928C7C0B00A69AB6B1792D362927AFC2F75D8A26583D9B417DD6D5A4"
 }
