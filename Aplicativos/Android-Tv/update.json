@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 85,
-  "versionName": "1.7.0",
-  "latestVersionCode": 85,
-  "latestVersionInfo": "Versão 1.7.0",
+  "versionCode": 86,
+  "versionName": "1.7.1",
+  "latestVersionCode": 86,
+  "latestVersionInfo": "Versão 1.7.1",
   "codeDownloader": "",
   "releaseNotes": [
-    "Ajusta a faixa Em Alta, com aba deslizante para os streamings.",
-    "Oculta os cards acima da faixa e mostra a versão na tela inicial."
+    "Ajusta a seleção dos streamings e adapta a faixa ao tema.",
+    "Aumenta os números do Top 10 e ajusta o som na navegação."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.0.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.0.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.1.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.1.apk",
   "mandatory": false,
-  "sha256": "9AF2B8BA46F69829D6240C03A37406680FB0D1AB833E89235F5E6141170B7A9D"
+  "sha256": "89CD14C8DB39ED4FE9761806E4F4BDD892F057DE01A987D5F422F5DAE917CF9B"
 }
