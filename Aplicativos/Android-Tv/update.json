@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 79,
-  "versionName": "1.6.4",
-  "latestVersionCode": 79,
-  "latestVersionInfo": "Versão 1.6.4",
+  "versionCode": 80,
+  "versionName": "1.6.5",
+  "latestVersionCode": 80,
+  "latestVersionInfo": "Versão 1.6.5",
   "codeDownloader": "",
   "releaseNotes": [
-    "Adiciona Top 10 de filmes e séries por plataforma na tela inicial.",
-    "Apresenta os logos dos serviços de streaming e a posição no ranking.",
-    "Melhora o carregamento e a navegação da seção Em Alta."
+    "Ajusta a navegação do Top 10 e a faixa de serviços conforme o tema.",
+    "Exibe as posições ao lado dos cartazes, incluindo o número 10.",
+    "Permite procurar o conteúdo em outros servidores disponíveis."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.4.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.4.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.5.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.6.5.apk",
   "mandatory": false,
-  "sha256": "10BACD2DE430AE094D8803690517C1098913FA5D64660A0B51C8C7EA3F1AAAFD"
+  "sha256": "963161362D1FBC5B7C66273E0C9D955372D7F7C3FACAEB3838AE8D70BE2A3AB0"
 }
