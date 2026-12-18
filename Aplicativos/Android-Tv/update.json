@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "versionCode": 89,
-  "versionName": "1.7.4",
-  "latestVersionCode": 89,
-  "latestVersionInfo": "Versão 1.7.4",
+  "versionCode": 90,
+  "versionName": "1.7.5",
+  "latestVersionCode": 90,
+  "latestVersionInfo": "Versão 1.7.5",
   "codeDownloader": "",
   "releaseNotes": [
-    "Remove o tom claro da seleção dos streamings.",
-    "Amplia o número 10 e ajusta sua posição atrás da capa."
+    "Otimiza a navegação pelas miniaturas do Continue assistindo.",
+    "Acelera a busca de filmes e séries do Top 10 em outros servidores."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.4.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.4.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.5.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.5.apk",
   "mandatory": false,
-  "sha256": "09E7D45B92EE78620777104225AA27A6892D0F97AE7B8D88669B03B51000CA8C"
+  "sha256": "220B31224C9D1B029A77DDD0BD739613558316EB4D16E2F6FD2EFBCB6771F15E"
 }
