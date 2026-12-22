@@ -93,14 +93,14 @@
       ]
     },
     "3010": {
-      "nomePrincipal": "MaxTv",
+      "nomePrincipal": "Bleck",
       "fontes": [
         {
-          "nomeFonte": "Max",
+          "nomeFonte": "Bleck",
           "servidores": [
             {
-              "serverName": "Max",
-              "serverHost": "http://maxtvblack.m3ucollector.com"
+              "serverName": "Bleck",
+              "serverHost": "http://bleck.store"
             }
           ]
         }
