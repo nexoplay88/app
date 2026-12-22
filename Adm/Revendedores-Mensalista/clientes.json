@@ -1,13 +1,13 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-30T23:02:20.762142Z",
+  "atualizadoEm": "2026-12-22T16:37:25.027112Z",
   "clientes": [
     {
       "id": "1b845e1c-9481-4929-aec5-b8f8966507f3",
       "nome": "Aleson",
       "usuario": "arecommercedigital@gmail.com",
       "whatsapp": "11945554784",
-      "mensalidade": 200,
+      "mensalidade": 200.0,
       "vencimento": 10,
       "ativo": true,
       "pagamentos": {
@@ -22,6 +22,10 @@
         "2026-11": {
           "pago": 200.0,
           "atualizadoEm": "2026-11-30T22:59:50.685678Z"
+        },
+        "2026-12": {
+          "pago": 200.0,
+          "atualizadoEm": "2026-12-22T16:35:40.266550Z"
         }
       }
     },
@@ -41,29 +45,6 @@
         "2026-11": {
           "pago": 200.0,
           "atualizadoEm": "2026-11-30T23:00:05.382087Z"
-        }
-      }
-    },
-    {
-      "id": "ad242c9b-2b6d-4452-9165-305c74367b99",
-      "nome": "Clademilson",
-      "usuario": "claudemilson.passos.gomes@gmail.com",
-      "whatsapp": "5561981585716",
-      "mensalidade": 200,
-      "vencimento": 15,
-      "ativo": true,
-      "pagamentos": {
-        "2026-09": {
-          "pago": 200,
-          "atualizadoEm": "2026-09-15T15:00:00.000Z"
-        },
-        "2026-10": {
-          "pago": 200,
-          "atualizadoEm": "2026-10-15T15:00:00.000Z"
-        },
-        "2026-11": {
-          "pago": 200.0,
-          "atualizadoEm": "2026-11-30T23:00:49.148535Z"
         }
       }
     },
@@ -111,21 +92,6 @@
       }
     },
     {
-      "id": "53fdeb08-c4a9-4a03-98c6-b74fa2611c27",
-      "nome": "Lucas Eduardo",
-      "usuario": "ferreiralins1810@gmail.com",
-      "whatsapp": "8195794795",
-      "mensalidade": 150.0,
-      "vencimento": 30,
-      "ativo": true,
-      "pagamentos": {
-        "2026-09": {
-          "pago": 200,
-          "atualizadoEm": "2026-10-17T15:00:00.000Z"
-        }
-      }
-    },
-    {
       "id": "77313b25-1ec1-4104-a2aa-4a9fb84d6aae",
       "nome": "Rafhael Barros",
       "usuario": "rbtvonline32@gmail.com",
@@ -146,25 +112,6 @@
         "2026-11": {
           "pago": 0,
           "atualizadoEm": "2026-11-18T15:00:00.000Z"
-        }
-      }
-    },
-    {
-      "id": "36fb4690870e41d5a03ab85b95a53ff8",
-      "nome": "Matheus Andrade",
-      "usuario": "matheus.tora996@gmail.com",
-      "whatsapp": "54992680868",
-      "mensalidade": 200.0,
-      "vencimento": 10,
-      "ativo": true,
-      "pagamentos": {
-        "2026-11": {
-          "pago": 200.0,
-          "atualizadoEm": "2026-11-19T12:45:39.371984Z"
-        },
-        "2026-12": {
-          "pago": 200.0,
-          "atualizadoEm": "2026-11-19T12:46:03.987385Z"
         }
       }
     }
