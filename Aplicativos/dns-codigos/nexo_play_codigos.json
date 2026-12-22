@@ -105,6 +105,20 @@
           ]
         }
       ]
+    },
+    "0000": {
+      "nomePrincipal": "Doramaflix",
+      "fontes": [
+        {
+          "nomeFonte": "DoramaFlix",
+          "servidores": [
+            {
+              "serverName": "Doramas",
+              "serverHost": "https://doraflix.digital"
+            }
+          ]
+        }
+      ]
     }
   }
 }
