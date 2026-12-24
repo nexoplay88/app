@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-22T16:37:25.027112Z",
+  "atualizadoEm": "2026-12-24T16:25:46.259815Z",
   "clientes": [
     {
       "id": "1b845e1c-9481-4929-aec5-b8f8966507f3",
@@ -88,6 +88,11 @@
           "pago": 200.0,
           "atualizadoEm": "2026-11-30T23:00:21.172582Z",
           "valorDevido": 200.0
+        },
+        "2026-12": {
+          "valorDevido": 200.0,
+          "pago": 200.0,
+          "atualizadoEm": "2026-12-24T16:25:44.959788Z"
         }
       }
     },
