@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 91,
-  "versionName": "1.7.6",
-  "latestVersionCode": 91,
-  "latestVersionInfo": "Versão 1.7.6",
+  "versionCode": 92,
+  "versionName": "1.7.7",
+  "latestVersionCode": 92,
+  "latestVersionInfo": "Versão 1.7.7",
   "codeDownloader": "",
   "releaseNotes": [
-    "Corrige a posição inicial do Top 10 ao selecionar um streaming."
+    "Integração TMDB para detalhes, imagens e episódios."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.6.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.6.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.7_TMDB_teste.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.7_TMDB_teste.apk",
   "mandatory": false,
-  "sha256": "CE3A9ACD30A169283D2706BCFAEC6FD601D8F7741C0CA13AE2B138CC9DC8D841"
+  "sha256": "701C4DFCBFC5A84B19B9FC8C964822EB2E6F7C36A3367E68DDA0FDE4826A817C"
 }
