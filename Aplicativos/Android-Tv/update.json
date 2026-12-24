@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 92,
-  "versionName": "1.7.7",
-  "latestVersionCode": 92,
-  "latestVersionInfo": "Versão 1.7.7",
+  "versionCode": 93,
+  "versionName": "1.7.8",
+  "latestVersionCode": 93,
+  "latestVersionInfo": "Versão 1.7.8",
   "codeDownloader": "",
   "releaseNotes": [
-    "Integração TMDB para detalhes, imagens e episódios."
+    "Suaviza a atualização das miniaturas dos episódios nas telas de séries."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.7_TMDB_teste.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.7_TMDB_teste.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.8.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.8.apk",
   "mandatory": false,
-  "sha256": "701C4DFCBFC5A84B19B9FC8C964822EB2E6F7C36A3367E68DDA0FDE4826A817C"
+  "sha256": "DA75E17BB5473F0633A43069C076B75687C47C327706868EA939283E54D6352D"
 }
