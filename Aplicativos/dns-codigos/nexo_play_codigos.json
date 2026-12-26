@@ -119,6 +119,49 @@
           ]
         }
       ]
+    },
+    "6666": {
+      "nomePrincipal": "Teste",
+      "fontes": [
+        {
+          "nomeFonte": "Netplay",
+          "servidores": [
+            {
+              "serverName": "Seven",
+              "serverHost": "http://anconectlink2.fun"
+            },
+            {
+              "serverName": "Speed",
+              "serverHost": "http://p2cat.shop"
+            },
+            {
+              "serverName": "Galaxy",
+              "serverHost": "http://inconectlink2.fun"
+            },
+            {
+              "serverName": "Explosion",
+              "serverHost": "http://stxcine.site"
+            },
+            {
+              "serverName": "Atena",
+              "serverHost": "http://skconectlink2.fun"
+            }
+          ]
+        },
+        {
+          "nomeFonte": "NexoPlay",
+          "servidores": [
+            {
+              "serverName": "Seven",
+              "serverHost": "http://seven.tvson.shop"
+            },
+            {
+              "serverName": "galaxy 2",
+              "serverHost": "https://galaxy.tvson.shop"
+            }
+          ]
+        }
+      ]
     }
   }
 }
