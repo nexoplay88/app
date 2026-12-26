@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 93,
-  "versionName": "1.7.8",
-  "latestVersionCode": 93,
-  "latestVersionInfo": "Versão 1.7.8",
+  "versionCode": 101,
+  "versionName": "1.8.6",
+  "latestVersionCode": 101,
+  "latestVersionInfo": "Versão 1.8.6",
   "codeDownloader": "",
   "releaseNotes": [
-    "Suaviza a atualização das miniaturas dos episódios nas telas de séries."
+    "Corrige o círculo de seleção nos botões centrais do player."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.8.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.7.8.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.8.6.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v1.8.6.apk",
   "mandatory": false,
-  "sha256": "DA75E17BB5473F0633A43069C076B75687C47C327706868EA939283E54D6352D"
+  "sha256": "D03B00A0C056CE55A1753BD08FB891B81D8F53CD12C4F2973B4BD96A7AD85205"
 }
