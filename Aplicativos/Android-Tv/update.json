@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 106,
-  "versionName": "0.7.79",
-  "latestVersionCode": 106,
-  "latestVersionInfo": "Versão 0.7.79",
+  "versionCode": 110,
+  "versionName": "0.7.83",
+  "latestVersionCode": 110,
+  "latestVersionInfo": "Versão 0.7.83",
   "codeDownloader": "",
   "releaseNotes": [
-    "Ajustes na navegação, no filtro e nos players."
+    "Recomendações de filmes e degradê mais leve nos detalhes."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.79.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.79.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.83.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.83.apk",
   "mandatory": false,
-  "sha256": "fe14d269871d41cec99ee37dbef12b709c56c6c14cf4de87bc97f657784f3157"
+  "sha256": "2d6e5f89f1cad30259ae338408d60452a358218509cb9bd04af0848dad8ed68e"
 }
