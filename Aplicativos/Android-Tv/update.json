@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 104,
-  "versionName": "0.7.77",
-  "latestVersionCode": 104,
-  "latestVersionInfo": "Versão 0.7.77",
+  "versionCode": 106,
+  "versionName": "0.7.79",
+  "latestVersionCode": 106,
+  "latestVersionInfo": "Versão 0.7.79",
   "codeDownloader": "",
   "releaseNotes": [
-    "Área adulta por PIN e ajustes de navegação e confirmação."
+    "Ajustes na navegação, no filtro e nos players."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.77.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.77.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.79.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.79.apk",
   "mandatory": false,
-  "sha256": "0d659ce58d8a6bc7cd2a17d1d92824045c846bab66bb6c6ecc576a9cd21b7e36"
+  "sha256": "fe14d269871d41cec99ee37dbef12b709c56c6c14cf4de87bc97f657784f3157"
 }
