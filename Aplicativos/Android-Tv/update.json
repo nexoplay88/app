@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 102,
-  "versionName": "0.7.75",
-  "latestVersionCode": 102,
-  "latestVersionInfo": "Versão 0.7.75",
+  "versionCode": 103,
+  "versionName": "0.7.76",
+  "latestVersionCode": 103,
+  "latestVersionInfo": "Versão 0.7.76",
   "codeDownloader": "",
   "releaseNotes": [
-    "Atualização do Nexo Play para Android TV e celular."
+    "Correções no progresso dos episódios e no player de TV ao vivo."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.75.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.75.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.76.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.76.apk",
   "mandatory": false,
-  "sha256": "b53b2ff7970ad1d5e782461c65b51f88bab39705de4c1624b8b3130aa7ff963e"
+  "sha256": "d2977945fed5f3afe99a1dba4b52f596ab8f1ad3cbd789a122d2dc9f5f00c44a"
 }
