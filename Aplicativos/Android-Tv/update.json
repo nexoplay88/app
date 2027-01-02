@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 103,
-  "versionName": "0.7.76",
-  "latestVersionCode": 103,
-  "latestVersionInfo": "Versão 0.7.76",
+  "versionCode": 104,
+  "versionName": "0.7.77",
+  "latestVersionCode": 104,
+  "latestVersionInfo": "Versão 0.7.77",
   "codeDownloader": "",
   "releaseNotes": [
-    "Correções no progresso dos episódios e no player de TV ao vivo."
+    "Área adulta por PIN e ajustes de navegação e confirmação."
   ],
-  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.76.apk",
-  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.76.apk",
+  "url": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.77.apk",
+  "apk": "https://nexoplay88.github.io/app/Aplicativos/Android-Tv/NexoPlay_v0.7.77.apk",
   "mandatory": false,
-  "sha256": "d2977945fed5f3afe99a1dba4b52f596ab8f1ad3cbd789a122d2dc9f5f00c44a"
+  "sha256": "0d659ce58d8a6bc7cd2a17d1d92824045c846bab66bb6c6ecc576a9cd21b7e36"
 }
